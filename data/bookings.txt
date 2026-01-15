@@ -1,0 +1,5 @@
+"movie" :KGF | "show_time": 10.00am | "seat": 5 | "price": 1000
+"movie" :RRR | "show_time": 1.00pm | "seat": 5 | "price": 1000
+"movie" :KGF | "show_time": 1.00pm | "seat": 5 | "price": 1000
+"movie" :RRR | "show_time": 4.00pm | "seat": 20 | "price": 4000
+"movie" :RRR | "show_time": 1.00pm | "seat": 5 | "price": 1000
